@@ -2,20 +2,6 @@
 
 **`Python Developer | Web Apps, Automation & API Integrations`**
 
-🇺🇸 [English](#-english) · 🇧🇷 [Português](#-português)
-
-<p align="left">
-    <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-rodrigues-543053325/">
-        <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://agenda-aeronaves.onrender.com/">
-        <img alt="Live demo: Aircraft Scheduling" title="Aircraft Scheduling" src="https://img.shields.io/badge/Demo-Aircraft_Scheduling-0B1F3A?style=for-the-badge&logo=render&logoColor=white" />
-    </a>
-    <a href="https://app-metar.onrender.com/">
-        <img alt="Live demo: Aerodrome Briefing" title="Aerodrome Briefing" src="https://img.shields.io/badge/Demo-Aerodrome_Briefing-2E7D32?style=for-the-badge&logo=render&logoColor=white" />
-    </a>
-</p>
-
 ## 🇺🇸 English
 
 I build Python web apps and automations that remove manual work and errors from small businesses. Background in aviation operations, which shows in my projects. B.Sc. in Software Engineering.
@@ -64,7 +50,7 @@ Sistema de agendamento para escolas de aviação: login por perfil, bloqueio de 
 
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `pytest` `GitHub Actions` `Render`
 
-[Live demo ↗️](https://agenda-aeronaves.onrender.com/) (password `demo123`) · [Source code ↗️](https://github.com/joaopedrorf/agenda-aeronaves)
+[Live demo ↗️](https://agenda-aeronaves.onrender.com/) (password `demo123`)
 
 #### 🛩️ Aerodrome Briefing · Briefing de Aeródromo
 Pulls METAR, TAF and NOTAM data from two external APIs in parallel and decodes it into plain language, in English or Portuguese. Keeps working when one source is down. Informational only, not an official briefing.
@@ -73,4 +59,4 @@ Reúne METAR, TAF e NOTAM de duas APIs externas, em paralelo, e traduz para ling
 
 `Python` `Flask` `Requests` `pytest` `Gunicorn` `Render`
 
-[Live demo ↗️](https://app-metar.onrender.com/) · [Source code ↗️](https://github.com/joaopedrorf/app-metar)
+[Live demo ↗️](https://app-metar.onrender.com/)
