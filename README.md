@@ -1,26 +1,26 @@
 # 👨‍💻 João Pedro Rodrigues
 
-**`Python Developer | Web Apps, Automation & API Integrations`**
+**`Python Developer | WhatsApp Bots, Automation, Flask Web Apps & Spreadsheets`**
 
 ## 🇺🇸 English
 
-I build Python web apps and automations that remove manual work and errors from small businesses. Background in aviation operations, which shows in my projects. B.Sc. in Software Engineering.
+I build WhatsApp bots, automations and small Python web apps that remove manual work from small businesses. I also build custom Excel / Google Sheets spreadsheets. Background in aviation operations. B.Sc. in Software Engineering.
 
 **What I can help with:**
-- **Automation:** spreadsheets, reports, e-mails and PDFs generated automatically
-- **Data collection:** web scraping and API integrations
+- **WhatsApp bots:** customer service, FAQs, quick-reply buttons, booking and human handoff
+- **Automation:** reports, e-mails, PDFs and spreadsheets that fill themselves
 - **Small web apps:** login, forms, dashboards and reminders (Python + Flask)
-- **Fixes and improvements** to existing Python/Flask projects
+- **Custom spreadsheets:** Excel or Google Sheets, built from scratch or adapted
 
 ## 🇧🇷 Português
 
-Desenvolvo sistemas web e automações em Python que reduzem trabalho manual e erros em pequenos negócios. Tenho experiência no setor de aviação, que aparece nos meus projetos. Formado em Engenharia de Software (UNOPAR).
+Faço bots de WhatsApp, automações e sistemas web simples em Python que tiram trabalho manual de pequenos negócios. Também monto planilhas de gestão sob encomenda (Excel / Google Sheets). Experiência no setor de aviação. Formado em Engenharia de Software (UNOPAR).
 
 **Como posso ajudar:**
-- **Automação:** planilhas, relatórios, e-mails e PDFs gerados sozinhos
-- **Coleta de dados:** raspagem de sites e integração com APIs
-- **Sistemas web simples:** login, cadastros, painel e avisos (Python + Flask)
-- **Correções e melhorias** em projetos Python/Flask existentes
+- **Bots de WhatsApp:** atendimento, perguntas frequentes, botões, agendamento e atendente humano
+- **Automação:** relatórios, e-mails, PDFs e planilhas que se preenchem sozinhos
+- **Sistemas web simples:** login, cadastro, painel e avisos (Python + Flask)
+- **Planilhas sob encomenda:** Excel ou Google Sheets, do zero ou adaptando a sua
 
 ---
 
@@ -43,20 +43,36 @@ Desenvolvo sistemas web e automações em Python que reduzem trabalho manual e e
 
 ### 🛠️ Featured projects · Projetos em destaque
 
-#### ✈️ Aircraft Scheduling · Agenda de Aeronaves
-Booking system for flight schools: role-based login, double-booking prevention with suggested free slots, document expiry tracking, e-mail reminders, flight-hour logging and a mobile layout. 70 automated tests run on every push.
+#### 💬 WhatsApp Customer-Service Bot · Bot de Atendimento
+Answers FAQs (even with typos), uses native quick-reply buttons, books appointments step by step and hands off to a human. Optional AI that answers only from the business's own information.
 
-Sistema de agendamento para escolas de aviação: login por perfil, bloqueio de conflitos com sugestão de horário livre, controle de vencimentos, avisos por e-mail, registro de horas e versão para celular. 70 testes automáticos a cada envio.
+Responde perguntas frequentes (mesmo com erro de digitação), usa botões nativos, agenda em etapas e chama um atendente humano. IA opcional que responde só com as informações do negócio.
+
+`Python` `Flask` `WhatsApp Cloud API` `pytest` `Render`
+
+[Live demo ↗️](https://bot-atendimento-demo.onrender.com/) · [Code](https://github.com/joaopedrorf/bot-atendimento-whatsapp)
+
+#### 🗓️ Flight Scheduling for Flight Schools · Agendamento para Escolas de Aviação
+Multi-club booking system with live weather (METAR/TAF) on the booking screen, document expiry alerts and per-club data isolation.
+
+Sistema de agendamento de voos para vários aeroclubes, com METAR/TAF na tela de reserva, alerta de vencimentos e dados separados por clube.
+
+`Python` `Flask` `SQLAlchemy` `PostgreSQL` `pytest` `Render`
+
+[Live demo ↗️](https://voaplan-demo.onrender.com/)
+
+#### ✈️ Aircraft Scheduling · Agenda de Aeronaves
+Role-based login, double-booking prevention with suggested free slots, document expiry tracking, e-mail reminders, flight-hour logging and a mobile layout. 70 automated tests run on every push.
+
+Login por perfil, bloqueio de conflitos com sugestão de horário livre, controle de vencimentos, avisos por e-mail, registro de horas e versão para celular. 70 testes automáticos a cada envio.
 
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `pytest` `GitHub Actions` `Render`
 
 [Live demo ↗️](https://agenda-aeronaves.onrender.com/) (password `demo123`)
 
-#### 🛩️ Aerodrome Briefing · Briefing de Aeródromo
-Pulls METAR, TAF and NOTAM data from two external APIs in parallel and decodes it into plain language, in English or Portuguese. Keeps working when one source is down. Informational only, not an official briefing.
+#### 📊 Custom Spreadsheets · Planilhas sob Encomenda
+Example: management spreadsheet with 9 tabs and about 3,600 formulas. I build or adapt one for your business.
 
-Reúne METAR, TAF e NOTAM de duas APIs externas, em paralelo, e traduz para linguagem simples, em português ou inglês. Continua funcionando se uma das fontes cair. Apenas informativo, não substitui o briefing oficial.
+Exemplo: planilha de gestão com 9 abas e cerca de 3.600 fórmulas. Monto ou adapto uma para o seu negócio.
 
-`Python` `Flask` `Requests` `pytest` `Gunicorn` `Render`
-
-[Live demo ↗️](https://app-metar.onrender.com/)
+`Excel` `Google Sheets`
